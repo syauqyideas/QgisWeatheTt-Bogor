@@ -1,0 +1,39 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile Python
+        run: |
+          python -m py_compile fetch_weather.py serve.py
+          python -m py_compile qgis/build_project.py qgis/make_dem.py qgis/make_basemap.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Syntax check JS
+        run: |
+          node --check dashboard/app.js
+          node --check dashboard/config.js
+
+      - name: Validate JSON data
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for p in pathlib.Path("data").glob("*.json"):
+              json.loads(p.read_text(encoding="utf-8"))
+              print("ok", p)
+          PY

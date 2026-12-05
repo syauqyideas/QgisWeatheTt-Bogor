@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / konfigurasi lokal
+.env
+.env.*
+!.env.example
+dashboard/config.local.js
+*.pem
+
+# QGIS / GDAL
+*.aux.xml
+*.qgs~
+*.qgz~
+*.qmd~
+
+# Data sementara
+*.log
+*.tmp
+*.part
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

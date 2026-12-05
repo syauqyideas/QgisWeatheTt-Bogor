@@ -1,0 +1,957 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "BOB-01",
+    "name": "Bogor Tengah",
+    "region": "Kota Bogor",
+    "kecamatan": "Bogor Tengah",
+    "lat": -6.595,
+    "lon": 106.797,
+    "elevation": 259.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.0,
+    "apparent_temperature": 30.6,
+    "relative_humidity_2m": 83,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 20,
+    "pressure_msl": 1011.6,
+    "wind_speed_10m": 5.5,
+    "wind_direction_10m": 167,
+    "wind_gusts_10m": 15.5,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.797,
+     -6.595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "BOB-02",
+    "name": "Bogor Utara",
+    "region": "Kota Bogor",
+    "kecamatan": "Bogor Utara",
+    "lat": -6.565,
+    "lon": 106.8,
+    "elevation": 202.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.0,
+    "apparent_temperature": 30.6,
+    "relative_humidity_2m": 83,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 20,
+    "pressure_msl": 1011.6,
+    "wind_speed_10m": 5.5,
+    "wind_direction_10m": 167,
+    "wind_gusts_10m": 15.5,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.8,
+     -6.565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "BOB-03",
+    "name": "Bogor Timur",
+    "region": "Kota Bogor",
+    "kecamatan": "Bogor Timur",
+    "lat": -6.6,
+    "lon": 106.82,
+    "elevation": 251.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.9,
+    "apparent_temperature": 31.0,
+    "relative_humidity_2m": 83,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 27,
+    "pressure_msl": 1011.8,
+    "wind_speed_10m": 1.5,
+    "wind_direction_10m": 144,
+    "wind_gusts_10m": 7.6,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.82,
+     -6.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "BOB-04",
+    "name": "Bogor Barat",
+    "region": "Kota Bogor",
+    "kecamatan": "Bogor Barat",
+    "lat": -6.585,
+    "lon": 106.77,
+    "elevation": 227.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.0,
+    "apparent_temperature": 30.6,
+    "relative_humidity_2m": 83,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 20,
+    "pressure_msl": 1011.6,
+    "wind_speed_10m": 5.5,
+    "wind_direction_10m": 167,
+    "wind_gusts_10m": 15.5,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.77,
+     -6.585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "BOB-05",
+    "name": "Bogor Selatan",
+    "region": "Kota Bogor",
+    "kecamatan": "Bogor Selatan",
+    "lat": -6.63,
+    "lon": 106.795,
+    "elevation": 302.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.6,
+    "apparent_temperature": 29.7,
+    "relative_humidity_2m": 86,
+    "precipitation": 0.0,
+    "precipitation_probability": 16,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 33,
+    "pressure_msl": 1012.4,
+    "wind_speed_10m": 9.5,
+    "wind_direction_10m": 170,
+    "wind_gusts_10m": 25.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.795,
+     -6.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "BOB-06",
+    "name": "Tanah Sareal",
+    "region": "Kota Bogor",
+    "kecamatan": "Tanah Sareal",
+    "lat": -6.56,
+    "lon": 106.775,
+    "elevation": 193.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.0,
+    "apparent_temperature": 30.6,
+    "relative_humidity_2m": 83,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 20,
+    "pressure_msl": 1011.6,
+    "wind_speed_10m": 5.5,
+    "wind_direction_10m": 167,
+    "wind_gusts_10m": 15.5,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.775,
+     -6.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-01",
+    "name": "Cibinong",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cibinong",
+    "lat": -6.481,
+    "lon": 106.855,
+    "elevation": 134.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.4,
+    "apparent_temperature": 32.1,
+    "relative_humidity_2m": 85,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 25,
+    "pressure_msl": 1011.4,
+    "wind_speed_10m": 1.1,
+    "wind_direction_10m": 342,
+    "wind_gusts_10m": 6.1,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.855,
+     -6.481
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-02",
+    "name": "Cileungsi",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cileungsi",
+    "lat": -6.395,
+    "lon": 106.96,
+    "elevation": 79.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.6,
+    "apparent_temperature": 31.4,
+    "relative_humidity_2m": 90,
+    "precipitation": 0.0,
+    "precipitation_probability": 6,
+    "weather_code": 2,
+    "weather_label": "Berawan",
+    "icon": "⛅",
+    "cloud_cover": 63,
+    "pressure_msl": 1011.3,
+    "wind_speed_10m": 1.5,
+    "wind_direction_10m": 45,
+    "wind_gusts_10m": 7.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.96,
+     -6.395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-03",
+    "name": "Jonggol",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Jonggol",
+    "lat": -6.47,
+    "lon": 107.07,
+    "elevation": 94.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.9,
+    "apparent_temperature": 31.1,
+    "relative_humidity_2m": 88,
+    "precipitation": 0.0,
+    "precipitation_probability": 6,
+    "weather_code": 2,
+    "weather_label": "Berawan",
+    "icon": "⛅",
+    "cloud_cover": 55,
+    "pressure_msl": 1011.3,
+    "wind_speed_10m": 4.0,
+    "wind_direction_10m": 159,
+    "wind_gusts_10m": 10.8,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.07,
+     -6.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-04",
+    "name": "Cariu",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cariu",
+    "lat": -6.51,
+    "lon": 107.13,
+    "elevation": 93.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.9,
+    "apparent_temperature": 30.9,
+    "relative_humidity_2m": 90,
+    "precipitation": 0.0,
+    "precipitation_probability": 2,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 36,
+    "pressure_msl": 1011.2,
+    "wind_speed_10m": 7.4,
+    "wind_direction_10m": 151,
+    "wind_gusts_10m": 16.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.13,
+     -6.51
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-05",
+    "name": "Leuwiliang",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Leuwiliang",
+    "lat": -6.57,
+    "lon": 106.63,
+    "elevation": 208.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.4,
+    "apparent_temperature": 30.9,
+    "relative_humidity_2m": 92,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 2,
+    "weather_label": "Berawan",
+    "icon": "⛅",
+    "cloud_cover": 66,
+    "pressure_msl": 1011.9,
+    "wind_speed_10m": 4.7,
+    "wind_direction_10m": 182,
+    "wind_gusts_10m": 13.3,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.63,
+     -6.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-06",
+    "name": "Cigudeg",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cigudeg",
+    "lat": -6.47,
+    "lon": 106.52,
+    "elevation": 199.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 24.6,
+    "apparent_temperature": 30.3,
+    "relative_humidity_2m": 96,
+    "precipitation": 0.0,
+    "precipitation_probability": 8,
+    "weather_code": 2,
+    "weather_label": "Berawan",
+    "icon": "⛅",
+    "cloud_cover": 74,
+    "pressure_msl": 1011.6,
+    "wind_speed_10m": 2.2,
+    "wind_direction_10m": 294,
+    "wind_gusts_10m": 7.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.52,
+     -6.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-07",
+    "name": "Parung",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Parung",
+    "lat": -6.42,
+    "lon": 106.73,
+    "elevation": 99.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.3,
+    "apparent_temperature": 31.3,
+    "relative_humidity_2m": 94,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 29,
+    "pressure_msl": 1011.4,
+    "wind_speed_10m": 1.5,
+    "wind_direction_10m": 234,
+    "wind_gusts_10m": 7.2,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.73,
+     -6.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-08",
+    "name": "Ciawi",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Ciawi",
+    "lat": -6.66,
+    "lon": 106.85,
+    "elevation": 476.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 24.4,
+    "apparent_temperature": 27.9,
+    "relative_humidity_2m": 85,
+    "precipitation": 0.0,
+    "precipitation_probability": 16,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 33,
+    "pressure_msl": 1012.4,
+    "wind_speed_10m": 9.5,
+    "wind_direction_10m": 170,
+    "wind_gusts_10m": 25.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.85,
+     -6.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-09",
+    "name": "Cisarua (Puncak)",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cisarua",
+    "lat": -6.7,
+    "lon": 106.93,
+    "elevation": 932.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 22.7,
+    "apparent_temperature": 27.4,
+    "relative_humidity_2m": 95,
+    "precipitation": 0.05,
+    "precipitation_probability": 2,
+    "weather_code": 51,
+    "weather_label": "Gerimis Ringan",
+    "icon": "🌦️",
+    "cloud_cover": 39,
+    "pressure_msl": 1013.5,
+    "wind_speed_10m": 1.1,
+    "wind_direction_10m": 72,
+    "wind_gusts_10m": 10.4,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.93,
+     -6.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-10",
+    "name": "Megamendung",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Megamendung",
+    "lat": -6.68,
+    "lon": 106.89,
+    "elevation": 664.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 23.9,
+    "apparent_temperature": 28.0,
+    "relative_humidity_2m": 88,
+    "precipitation": 0.0,
+    "precipitation_probability": 16,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 41,
+    "pressure_msl": 1012.8,
+    "wind_speed_10m": 4.8,
+    "wind_direction_10m": 153,
+    "wind_gusts_10m": 13.0,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.89,
+     -6.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-11",
+    "name": "Sukaraja",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Sukaraja",
+    "lat": -6.55,
+    "lon": 106.83,
+    "elevation": 182.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.0,
+    "apparent_temperature": 30.7,
+    "relative_humidity_2m": 83,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 20,
+    "pressure_msl": 1011.6,
+    "wind_speed_10m": 5.5,
+    "wind_direction_10m": 167,
+    "wind_gusts_10m": 15.5,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.83,
+     -6.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-12",
+    "name": "Gunung Putri",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Gunung Putri",
+    "lat": -6.43,
+    "lon": 106.91,
+    "elevation": 100.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.9,
+    "apparent_temperature": 31.6,
+    "relative_humidity_2m": 89,
+    "precipitation": 0.0,
+    "precipitation_probability": 6,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 41,
+    "pressure_msl": 1011.3,
+    "wind_speed_10m": 2.4,
+    "wind_direction_10m": 351,
+    "wind_gusts_10m": 7.6,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.91,
+     -6.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-13",
+    "name": "Citeureup",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Citeureup",
+    "lat": -6.48,
+    "lon": 106.89,
+    "elevation": 123.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 26.1,
+    "apparent_temperature": 31.5,
+    "relative_humidity_2m": 85,
+    "precipitation": 0.0,
+    "precipitation_probability": 6,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 41,
+    "pressure_msl": 1011.5,
+    "wind_speed_10m": 2.2,
+    "wind_direction_10m": 346,
+    "wind_gusts_10m": 8.3,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.89,
+     -6.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-14",
+    "name": "Rumpin",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Rumpin",
+    "lat": -6.43,
+    "lon": 106.6,
+    "elevation": 92.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 24.7,
+    "apparent_temperature": 30.8,
+    "relative_humidity_2m": 98,
+    "precipitation": 0.0,
+    "precipitation_probability": 8,
+    "weather_code": 2,
+    "weather_label": "Berawan",
+    "icon": "⛅",
+    "cloud_cover": 76,
+    "pressure_msl": 1011.5,
+    "wind_speed_10m": 1.7,
+    "wind_direction_10m": 342,
+    "wind_gusts_10m": 7.2,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.6,
+     -6.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-15",
+    "name": "Nanggung",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Nanggung",
+    "lat": -6.61,
+    "lon": 106.56,
+    "elevation": 648.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 23.3,
+    "apparent_temperature": 27.4,
+    "relative_humidity_2m": 94,
+    "precipitation": 0.0,
+    "precipitation_probability": 8,
+    "weather_code": 45,
+    "weather_label": "Berkabut",
+    "icon": "🌫️",
+    "cloud_cover": 81,
+    "pressure_msl": 1013.2,
+    "wind_speed_10m": 6.7,
+    "wind_direction_10m": 186,
+    "wind_gusts_10m": 16.2,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.56,
+     -6.61
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-16",
+    "name": "Dramaga",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Dramaga",
+    "lat": -6.57,
+    "lon": 106.73,
+    "elevation": 183.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.2,
+    "apparent_temperature": 29.5,
+    "relative_humidity_2m": 86,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 41,
+    "pressure_msl": 1011.7,
+    "wind_speed_10m": 6.9,
+    "wind_direction_10m": 175,
+    "wind_gusts_10m": 16.6,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.73,
+     -6.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-17",
+    "name": "Ciampea",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Ciampea",
+    "lat": -6.56,
+    "lon": 106.69,
+    "elevation": 175.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.2,
+    "apparent_temperature": 29.5,
+    "relative_humidity_2m": 86,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 41,
+    "pressure_msl": 1011.7,
+    "wind_speed_10m": 6.9,
+    "wind_direction_10m": 175,
+    "wind_gusts_10m": 16.6,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.69,
+     -6.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-18",
+    "name": "Caringin",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Caringin",
+    "lat": -6.68,
+    "lon": 106.82,
+    "elevation": 416.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 24.8,
+    "apparent_temperature": 28.5,
+    "relative_humidity_2m": 85,
+    "precipitation": 0.0,
+    "precipitation_probability": 16,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 33,
+    "pressure_msl": 1012.4,
+    "wind_speed_10m": 9.5,
+    "wind_direction_10m": 170,
+    "wind_gusts_10m": 25.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.82,
+     -6.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-19",
+    "name": "Cijeruk",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cijeruk",
+    "lat": -6.7,
+    "lon": 106.8,
+    "elevation": 493.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 24.3,
+    "apparent_temperature": 27.7,
+    "relative_humidity_2m": 85,
+    "precipitation": 0.0,
+    "precipitation_probability": 16,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 33,
+    "pressure_msl": 1012.4,
+    "wind_speed_10m": 9.5,
+    "wind_direction_10m": 170,
+    "wind_gusts_10m": 25.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.8,
+     -6.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-20",
+    "name": "Bojonggede",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Bojonggede",
+    "lat": -6.47,
+    "lon": 106.8,
+    "elevation": 132.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.7,
+    "apparent_temperature": 31.7,
+    "relative_humidity_2m": 92,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 1,
+    "weather_label": "Sebagian Cerah",
+    "icon": "🌤️",
+    "cloud_cover": 25,
+    "pressure_msl": 1011.3,
+    "wind_speed_10m": 1.4,
+    "wind_direction_10m": 320,
+    "wind_gusts_10m": 6.5,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.8,
+     -6.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-21",
+    "name": "Tajurhalang",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Tajurhalang",
+    "lat": -6.47,
+    "lon": 106.755,
+    "elevation": 136.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 25.6,
+    "apparent_temperature": 31.4,
+    "relative_humidity_2m": 91,
+    "precipitation": 0.0,
+    "precipitation_probability": 4,
+    "weather_code": 0,
+    "weather_label": "Cerah",
+    "icon": "☀️",
+    "cloud_cover": 18,
+    "pressure_msl": 1011.4,
+    "wind_speed_10m": 1.8,
+    "wind_direction_10m": 204,
+    "wind_gusts_10m": 8.3,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.755,
+     -6.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "KBB-22",
+    "name": "Cigombong",
+    "region": "Kabupaten Bogor",
+    "kecamatan": "Cigombong",
+    "lat": -6.72,
+    "lon": 106.79,
+    "elevation": 602.0,
+    "time": "2026-12-05T06:45",
+    "temperature_2m": 23.0,
+    "apparent_temperature": 26.6,
+    "relative_humidity_2m": 96,
+    "precipitation": 0.0,
+    "precipitation_probability": 16,
+    "weather_code": 2,
+    "weather_label": "Berawan",
+    "icon": "⛅",
+    "cloud_cover": 71,
+    "pressure_msl": 1013.5,
+    "wind_speed_10m": 9.9,
+    "wind_direction_10m": 175,
+    "wind_gusts_10m": 29.9,
+    "is_day": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.79,
+     -6.72
+    ]
+   }
+  }
+ ]
+}

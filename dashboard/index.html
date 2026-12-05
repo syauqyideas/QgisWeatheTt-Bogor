@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>Bogor Weather Ops — Dashboard Cuaca 2.5D</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230d1b2a'/><circle cx='16' cy='16' r='8' fill='none' stroke='%234ee0c1' stroke-width='2'/></svg>" />
+</head>
+<body>
+
+<div id="map"></div>
+<div class="atmosphere"></div>
+
+<!-- ═══════════════════ TOP BAR ═══════════════════ -->
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#4ee0c1" stop-opacity=".45"/>
+            <stop offset="100%" stop-color="#4ee0c1" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="20" cy="20" r="19" fill="url(#g1)"/>
+        <circle cx="20" cy="20" r="14.5" fill="none" stroke="#4ee0c1" stroke-opacity=".35"/>
+        <circle cx="20" cy="20" r="9.5" fill="none" stroke="#4ee0c1" stroke-opacity=".75"/>
+        <circle cx="20" cy="20" r="2.6" fill="#4ee0c1"/>
+        <path d="M20 5.5 L20 9 M20 31 L20 34.5 M5.5 20 L9 20 M31 20 L34.5 20" stroke="#4ee0c1" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M27 13 A9.5 9.5 0 0 1 29.5 20" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <h1>Bogor Weather Ops<span class="dot">•</span><span class="live-pill"><i></i>LIVE</span></h1>
+      <p>Kota Bogor &amp; Kabupaten Bogor · Pantauan cuaca real-time · 2.5D</p>
+    </div>
+  </div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="topbar-right">
+    <div class="clock">
+      <strong id="clock">--:--:--</strong>
+      <span>WIB · <span id="datestamp">—</span></span>
+    </div>
+    <a class="qgis-link" href="../data/qgis_preview.png" target="_blank" rel="noopener"
+       title="Buka render QGIS A3 (relief + heksagon IDW)">QGIS</a>
+    <button class="icon-btn" id="btn-refresh" title="Muat ulang data">
+      <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 6.2M20 5v6h-6"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════════ LEFT PANEL ═══════════════════ -->
+<aside class="panel panel-left">
+  <div class="panel-head">
+    <div>
+      <h2>Jaringan Stasiun</h2>
+      <p><span id="station-count">0</span> titik pantau · INTERPOLASI IDW</p>
+    </div>
+    <span class="chip" id="rain-chip">—</span>
+  </div>
+
+  <div class="search">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="search" type="search" placeholder="Cari kecamatan / stasiun…" autocomplete="off" />
+  </div>
+
+  <div class="seg" id="seg-region">
+    <button class="on" data-region="all">Semua</button>
+    <button data-region="Kota">Kota Bogor</button>
+    <button data-region="Kab">Kab. Bogor</button>
+  </div>
+
+  <div class="station-list" id="station-list"></div>
+
+  <div class="panel-foot">
+    <div class="foot-row">
+      <span class="sync"><i id="sync-dot"></i><span id="sync-text">Tersinkron</span></span>
+      <span id="updated-at">—</span>
+    </div>
+    <div class="progress"><span id="progress-bar"></span></div>
+  </div>
+</aside>
+
+<!-- ═══════════════════ RIGHT PANEL ═══════════════════ -->
+<aside class="panel panel-right" id="detail"></aside>
+
+<!-- ═══════════════════ LEGEND ═══════════════════════ -->
+<div class="panel legend" id="legend"></div>
+
+<!-- ═══════════════════ MAP CONTROLS ═══════════════════ -->
+<div class="mapctl">
+  <div class="ctl-group">
+    <button class="ctl on" data-metric="temp" title="Suhu udara">
+      <span class="sw sw-temp"></span>Suhu
+    </button>
+    <button class="ctl" data-metric="rain" title="Curah hujan">
+      <span class="sw sw-rain"></span>Hujan
+    </button>
+    <button class="ctl" data-metric="prob" title="Probabilitas hujan">
+      <span class="sw sw-prob"></span>Peluang
+    </button>
+  </div>
+
+  <div class="ctl-group">
+    <button class="ctl" id="btn-terrain" title="Aktifkan / matikan relief 3D">
+      <svg viewBox="0 0 24 24"><path d="M3 19l6-9 4 5 3-4 5 8z"/></svg>Relief
+    </button>
+    <button class="ctl" id="btn-radar" title="Radar hujan RainViewer">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 4a8 8 0 0 1 8 8M12 7a5 5 0 0 1 5 5"/></svg>Radar
+    </button>
+    <button class="ctl" id="btn-basemap" title="Ganti basemap OSM">
+      <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg><span id="basemap-label">Gelap</span>
+    </button>
+  </div>
+
+  <div class="ctl-group vertical">
+    <button class="ctl icon-only" id="btn-zoom-in">+</button>
+    <button class="ctl icon-only" id="btn-zoom-out">−</button>
+    <button class="ctl icon-only" id="btn-reset" title="Reset tampilan 2.5D">
+      <svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="scale-note" id="scale-note"></div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
