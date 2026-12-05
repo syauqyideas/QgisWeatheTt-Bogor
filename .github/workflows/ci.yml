@@ -9,9 +9,9 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -20,9 +20,9 @@ jobs:
           python -m py_compile fetch_weather.py serve.py
           python -m py_compile qgis/build_project.py qgis/make_dem.py qgis/make_basemap.py
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Syntax check JS
         run: |
